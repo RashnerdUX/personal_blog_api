@@ -32,7 +32,7 @@ class BlogModel(db.Model):
     #This is how data is stored in the database. In rows and columns. Columns designate what each data should have
     id = db.Column(db.Integer, primary_key=True)
     #Primary key tells the database the unique identifier for queries
-    date = db.Column(db.DateTime, nullable=True, default=datetime.datetime.now())
+    createdAt = db.Column(db.DateTime, nullable=True, default=datetime.datetime.now())
     title = db.Column(db.String, nullable=True)
     category = db.Column(db.String, nullable=True)
     body = db.Column(db.String, nullable=True)
@@ -47,12 +47,12 @@ class BlogModel(db.Model):
         self.tags = json.dumps(value)
 
     def __repr__(self):
-        return f" The following blog post '{self.title}' was created by me on {self.date} in the {self.category} with the following tags - {self.tags}"
+        return f" The following blog post '{self.title}' was created by me on {self.createdAt} in the {self.category} with the following tags - {self.tags}"
 
 #This is where fields is used to define how to parse the resource object received from the database with Marshal module
 blog_fields = {
     "id": fields.Integer,
-    "date":fields.DateTime,
+    "createdAt":fields.DateTime,
     "title":fields.String,
     "category":fields.String,
     "body":fields.String,
