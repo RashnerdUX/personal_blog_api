@@ -94,6 +94,7 @@ class Blogpost(Resource):
         if result is None:
             new_post = BlogModel(**args)
             new_post.id = blog_id
+            # TODO: Add the variable "updatedAt" which will only show up for a post that has been edited
             db.session.add(new_post)
             db.session.commit()
             return {}, 201

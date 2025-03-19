@@ -4,9 +4,9 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="5bf1a861-d475-4b69-bfa1-92fcd8dce79f" name="Changes" comment="Full working API.Errors not fully handled yet">
+    <list default="true" id="5bf1a861-d475-4b69-bfa1-92fcd8dce79f" name="Changes" comment="Added README details">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/main.py" beforeDir="false" afterPath="$PROJECT_DIR$/main.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -112,11 +112,28 @@
       <option name="project" value="LOCAL" />
       <updated>1742329683357</updated>
     </task>
-    <option name="localTasksCounter" value="3" />
+    <task id="LOCAL-00003" summary="Added README details">
+      <option name="closed" value="true" />
+      <created>1742330885146</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1742330885146</updated>
+    </task>
+    <task id="LOCAL-00004" summary="Added README details">
+      <option name="closed" value="true" />
+      <created>1742331501484</created>
+      <option name="number" value="00004" />
+      <option name="presentableId" value="LOCAL-00004" />
+      <option name="project" value="LOCAL" />
+      <updated>1742331501484</updated>
+    </task>
+    <option name="localTasksCounter" value="5" />
     <servers />
   </component>
   <component name="VcsManagerConfiguration">
     <MESSAGE value="Full working API.Errors not fully handled yet" />
-    <option name="LAST_COMMIT_MESSAGE" value="Full working API.Errors not fully handled yet" />
+    <MESSAGE value="Added README details" />
+    <option name="LAST_COMMIT_MESSAGE" value="Added README details" />
   </component>
 </project>
